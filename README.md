@@ -3,10 +3,10 @@
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=blacklytning" alt="blacklytning" /> </p>
 
-- 🔭 I’m currently working on **Android**
+- 🔭 I’m currently working on **Backend**
 
-- 🌱 I’m currently learning **Python**
+- 🌱 I’m currently learning **Java**
 
-- 📫 How to reach me **blacklytning@yandex.com**
+- 📫 How to reach me **prathamesh@iusevimbtw.com**
 
 <img align="center" src="https://github-readme-stats.vercel.app/api?username=blacklytning&show_icons=true" alt="blacklytning" />
